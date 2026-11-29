@@ -1,0 +1,199 @@
+{
+  "facts": {
+    "people": [
+      [
+        "media-14",
+        "east/press-14",
+        "union/s-21"
+      ],
+      [
+        "media-42",
+        "east/press-42",
+        "union/s-44"
+      ]
+    ],
+    "keys": [
+      [
+        "east/k-old",
+        0,
+        95
+      ],
+      [
+        "east/k-next",
+        90,
+        200
+      ],
+      [
+        "union/u",
+        0,
+        200
+      ]
+    ],
+    "rights": [
+      [
+        "media-14",
+        "lake",
+        "warmup",
+        10,
+        120
+      ],
+      [
+        "media-14",
+        "port",
+        "relay",
+        10,
+        90
+      ],
+      [
+        "media-42",
+        "lake",
+        "warmup",
+        10,
+        120
+      ]
+    ],
+    "desks": [
+      [
+        "lake",
+        "lakedesk",
+        5
+      ],
+      [
+        "port",
+        "portdesk",
+        3
+      ]
+    ],
+    "assets": [
+      [
+        "warmup",
+        "lake",
+        35
+      ],
+      [
+        "relay",
+        "port",
+        46
+      ]
+    ]
+  },
+  "observations": [
+    {
+      "arrived_at": 24,
+      "issuer": "east",
+      "kind": "assertion",
+      "id": "a-1",
+      "claims": {
+        "subject": "press-14",
+        "key": "k-old",
+        "iat": 24,
+        "aud": "media",
+        "nonce": "n-1"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImVhc3Qvay1vbGQifQ.eyJpc3MiOiJlYXN0IiwicmVmIjoiYS0xIiwia2luZCI6ImFzc2VydGlvbiIsInN1YmplY3QiOiJwcmVzcy0xNCIsImtleSI6Imstb2xkIiwiaWF0IjoyNCwiYXVkIjoibWVkaWEiLCJub25jZSI6Im4tMSJ9.2KGnRpuqbsg71njhmE4AeLjdVYCPQMEzSMZJFim6n284E847fLJR8ZKdQjrQFjFMYpTn_1PaxCn_wA11zn_-Cg"
+    },
+    {
+      "arrived_at": 26,
+      "issuer": "union",
+      "kind": "assertion",
+      "id": "a-2",
+      "claims": {
+        "subject": "s-44",
+        "key": "u",
+        "iat": 26,
+        "aud": "media",
+        "nonce": "n-2"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InVuaW9uL3UifQ.eyJpc3MiOiJ1bmlvbiIsInJlZiI6ImEtMiIsImtpbmQiOiJhc3NlcnRpb24iLCJzdWJqZWN0Ijoicy00NCIsImtleSI6InUiLCJpYXQiOjI2LCJhdWQiOiJtZWRpYSIsIm5vbmNlIjoibi0yIn0.rK2lMsT1gu_Wf825unnU373IIdcn6pCNbwq6JMQuKfELdvNpaCyRxDzQw-DpFgjqsL0WhdnUOa0sUexcEzrlBg"
+    },
+    {
+      "arrived_at": 34,
+      "issuer": "east",
+      "kind": "assertion",
+      "id": "a-3",
+      "claims": {
+        "subject": "press-14",
+        "key": "k-old",
+        "iat": 34,
+        "aud": "media",
+        "nonce": "n-3"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImVhc3Qvay1vbGQifQ.eyJpc3MiOiJlYXN0IiwicmVmIjoiYS0zIiwia2luZCI6ImFzc2VydGlvbiIsInN1YmplY3QiOiJwcmVzcy0xNCIsImtleSI6Imstb2xkIiwiaWF0IjozNCwiYXVkIjoibWVkaWEiLCJub25jZSI6Im4tMyJ9.JCQ2zDNYqNYBf7iZHHI9apuStL6LEcyhXiFwIAAuvqZs5PkKYeCI-H-p0E3wFUY5XlDilUwkdvwMgaNEo0XqBQ"
+    },
+    {
+      "arrived_at": 46,
+      "issuer": "lake",
+      "kind": "claim",
+      "id": "c-11",
+      "claims": {
+        "assertion": "a-1",
+        "asset": "warmup"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6Imxha2UifQ.eyJpc3MiOiJsYWtlIiwicmVmIjoiYy0xMSIsImtpbmQiOiJjbGFpbSIsImFzc2VydGlvbiI6ImEtMSIsImFzc2V0Ijoid2FybXVwIn0.mIHB-dxNbk3ECjMEtLCo5vbdepwd6COy7y_I6Lf9lZbWjeQ5NoRnOrJFvxI3M2S8Z9BBvEL9o_tOZCrr57xiCQ"
+    },
+    {
+      "arrived_at": 47,
+      "issuer": "port",
+      "kind": "claim",
+      "id": "c-12",
+      "claims": {
+        "assertion": "a-3",
+        "asset": "relay"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InBvcnQifQ.eyJpc3MiOiJwb3J0IiwicmVmIjoiYy0xMiIsImtpbmQiOiJjbGFpbSIsImFzc2VydGlvbiI6ImEtMyIsImFzc2V0IjoicmVsYXkifQ.Dsjwoci4pg9NUxQjnjQqfh-gqjhbDjFtriOYpwGG4-J36SUkdK8be0jvVpeYMtzKCrq9eY2RIEaOB22mXpAHBQ"
+    },
+    {
+      "arrived_at": 55,
+      "issuer": "security",
+      "kind": "trust-revision",
+      "id": "t-1",
+      "claims": {
+        "issuer": "east",
+        "key": "k-old",
+        "from": 23,
+        "until": 41,
+        "revision": 1
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InNlY3VyaXR5In0.eyJpc3MiOiJzZWN1cml0eSIsInJlZiI6InQtMSIsImtpbmQiOiJ0cnVzdC1yZXZpc2lvbiIsImlzc3VlciI6ImVhc3QiLCJrZXkiOiJrLW9sZCIsImZyb20iOjIzLCJ1bnRpbCI6NDEsInJldmlzaW9uIjoxfQ.u7ZINqrlIGCTh61FKDHE42RHhIKl1JzdfrvBpqNLnBpWVAqD6NtNpY7H_6OyWr8H-sT-rRQuhSR2zq-yX5YICQ"
+    },
+    {
+      "arrived_at": 58,
+      "issuer": "lake",
+      "kind": "receipt",
+      "id": "r-11",
+      "claims": {
+        "claim": "c-11",
+        "completed_at": 51
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6Imxha2UifQ.eyJpc3MiOiJsYWtlIiwicmVmIjoici0xMSIsImtpbmQiOiJyZWNlaXB0IiwiY2xhaW0iOiJjLTExIiwiY29tcGxldGVkX2F0Ijo1MX0.ur4SquWYzu6tmQewdx7ZhLx2x9FMqZoj3RGslJcG7NMMciHXoCLqiyhYYoGuYU-qGSLYM__ePmyJtenmnxq9CA"
+    },
+    {
+      "arrived_at": 61,
+      "issuer": "security",
+      "kind": "trust-revision",
+      "id": "t-2",
+      "claims": {
+        "issuer": "east",
+        "key": "k-old",
+        "from": 23,
+        "until": 30,
+        "revision": 2
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InNlY3VyaXR5In0.eyJpc3MiOiJzZWN1cml0eSIsInJlZiI6InQtMiIsImtpbmQiOiJ0cnVzdC1yZXZpc2lvbiIsImlzc3VlciI6ImVhc3QiLCJrZXkiOiJrLW9sZCIsImZyb20iOjIzLCJ1bnRpbCI6MzAsInJldmlzaW9uIjoyfQ.IJXcDEdFq3ALJE_8lY9Fijd2O0jkfo8-0D39G5s9LONJ-KVsmp9KjZQ2jc9Vb0gY7p-hUx8AJ7xFkPLOS4iOBg"
+    },
+    {
+      "arrived_at": 63,
+      "issuer": "union",
+      "kind": "assertion",
+      "id": "a-4",
+      "claims": {
+        "subject": "s-21",
+        "key": "u",
+        "iat": 63,
+        "aud": "media",
+        "nonce": "n-4"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InVuaW9uL3UifQ.eyJpc3MiOiJ1bmlvbiIsInJlZiI6ImEtNCIsImtpbmQiOiJhc3NlcnRpb24iLCJzdWJqZWN0Ijoicy0yMSIsImtleSI6InUiLCJpYXQiOjYzLCJhdWQiOiJtZWRpYSIsIm5vbmNlIjoibi00In0.0JCQkwYwZOAyIeCESs9Y7r0W-91Bl7qrdctZAuZ5iU2uHXrOFYrLLv8e3h21QiUALB9LT5DTPp33bDIvVEb-BA"
+    }
+  ]
+}

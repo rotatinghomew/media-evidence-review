@@ -1,0 +1,27 @@
+{
+  "east/k-old": {
+    "crv": "Ed25519",
+    "x": "pYqTHJrp6yUJh5p9SyqYLhJugfmWkEPL3qXJnbPw6CI",
+    "kty": "OKP"
+  },
+  "union/u": {
+    "crv": "Ed25519",
+    "x": "6axciQCAUOaZanaXlggCbkOuTwX2UjPnjT6rcGigI88",
+    "kty": "OKP"
+  },
+  "lake": {
+    "crv": "Ed25519",
+    "x": "EYOUA1bJ9Wj9rY98Iv6PYBhSyZHqkS4etYkknsUke6A",
+    "kty": "OKP"
+  },
+  "port": {
+    "crv": "Ed25519",
+    "x": "iRs5fjGUaXPLFZqaRWiCklOZ52MJfU1U7US6FkXLDyA",
+    "kty": "OKP"
+  },
+  "security": {
+    "crv": "Ed25519",
+    "x": "SSR7k455qsMX9yWAhN7jAo_eRkCNSleTz6uePk8aN9c",
+    "kty": "OKP"
+  }
+}
